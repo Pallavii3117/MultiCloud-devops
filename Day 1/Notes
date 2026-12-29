@@ -1,0 +1,15 @@
+	1. Cloud  means storing and accessing data, applications, and services over the Internet instead of using your own computer's storage or servers.
+  2. Cloud :
+          Free trial , Pay as you go , reservation( eg, services for 3 years ) discount of 20 % or 30 %
+
+  For Protecting account => MFA => Multi factor authentication (eg, finger , otp, pin , password)
+
+  IAM => Identity and  acccess management
+
+  For AZURE =>  Entra id
+
+  For AWS = >  aws IAM (Identity and access management)
+
+  For GCP =>  gcp IAM   (Identity and access management)
+
+
