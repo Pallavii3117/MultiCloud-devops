@@ -1,0 +1,32 @@
+1. Steps to Create a Resource Group
+
+1. Login to Azure Portal: https://portal.azure.com
+2. Search for Resource Groups in the search bar.
+3. Click Resource Groups.
+4. Click + Create.
+5. Select your Subscription.
+6. Enter the Resource Group Name (Example: rg-dev-test).
+7. Select the Region (Example: Central India).
+8. Click Review + Create.
+9. Click Create.
+
+2. Field	Meaning
+Subscription      	:     Select your Azure subscription
+Resource Group Name	:     Name of your resource group
+Region              :   	Location where Resource Group metadata is stored
+
+3.Example 
+        - Subscription: Azure Subscription 1
+        - Resource Group Name: Pallavi-rg
+        - Region: Central India
+
+4. Important Points :
+                   - Every Azure resource belongs to a Resource Group.
+                   - A Resource Group belongs to one Subscription.
+                   - One Resource Group can contain multiple resources.
+                   - A Resource Group can contain resources from different regions.
+                   - Deleting a Resource Group deletes the resources inside it.        
+
+5. Purpose :
+            - A Resource Group is used to logically organize, manage and control related Azure resources in one place. 
+          
