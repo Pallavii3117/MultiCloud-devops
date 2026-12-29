@@ -1,0 +1,22 @@
+Services of Azure Category
+
+Service Category & 	Purpose
+1	AI + Machine Learning   :  	Build AI and ML applications
+2	Analytics               :  	Analyze large amounts of data
+3	Compute                 :  	Run applications and virtual machines
+4	Containers              : 	Deploy and manage containers
+5	Databases               : 	Store and manage data
+6	DevOps                  : 	Develop, test and deploy applications
+7	General                 : 	General cloud services
+8	Hybrid + Multicloud	    :   Connect on-premises and multiple clouds
+9	Identity                : 	Manage users and access
+10	Integration           : 	Connect applications and services
+11	Internet of Things (IoT)  : 	Connect and manage smart devices
+12	Management and Governance :	  Manage and control cloud resources
+13	Media                 :  	Process and deliver media
+14	Migration             : 	Move applications and data to Azure
+15	Monitor               :  	Monitor applications and resources
+16	Networking	          :   Manage network connectivity
+17	Security              : 	Protect cloud resources and data
+18	Storage               : 	Store files, data and backups
+19	Web + Mobile          : 	Build and host web and mobile applications
