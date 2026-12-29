@@ -1,0 +1,18 @@
+1. Cloud Service provider : 
+                       AWS , Azure , GCP = > Cloud service Provider
+ 
+              1. IaaS   = >   Infra as a service         => Virtual H/W   eg,  Server , Network 
+
+              2. PaaS  =>   Platform as a service        => App service , SQL , Database , AKS , EKS
+
+              3. SaaS   =>   Software as a service       => ready to use applicattion => gmail , google docs , Onedrive , Microsoft 365
+
+2. Hybrid Cloud : 
+   Definition: Hybrid Cloud is a combination of On-premises (Private Cloud) + Public Cloud.
+  - On-premises: Servers and infrastructure are maintained within the company's own premises.
+  - Private Cloud: Cloud infrastructure dedicated to a single organization.
+  - Public Cloud: Cloud services provided over the internet by providers like AWS, Azure and GCP.
+
+3. Real-life example: A bank stores customer details on its private infrastructure but uses public cloud resources for its website.
+
+4. Key Point: Hybrid Cloud = Private Cloud + Public Cloud working together.
