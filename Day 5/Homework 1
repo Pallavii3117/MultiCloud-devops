@@ -1,0 +1,170 @@
+1. What is Azure Resource Manager (ARM)
+            : Azure Resource Manager (ARM) is a management service in Azure that helps us to create, update, delete and manage Azure resources from one place
+
+2. Main Functions:
+       - Create: Create Azure resources
+       - Update: Make changes to existing resources
+       - Delete: Remove unwanted resources
+       - Access Control: Manage user permissions
+       - Locks: Prevent accidental deletion or modification
+       - Tags: Organize resources using labels
+3. Example: Using Azure Resource Manager, we can create and manage Virtual Machines, Storage Accounts and Resource Groups
+
+4.Azure Resource Manager – Terminology
+
+1. Resource: Any manageable item in Azure, such as VM, Storage Account, Database or Virtual Network
+
+2. Resource Group: A container used to group and manage related Azure resources
+
+3. Resource Provider: A service that provides Azure resources
+- Example: Microsoft.Compute, Microsoft.Storage
+4. Declarative Syntax: Defines what resources we want to create without specifying step-by-step commands
+
+5. ARM Template: A JSON file used to create and deploy Azure resources automatically
+
+6. Bicep File: A file used to define and deploy Azure infrastructure using simple code
+
+7. Extension Resource: A resource that adds extra functionality or permissions to another resource
+- Example: Role Assignment
+Remember:
+- ARM Template = JSON format
+- Bicep = Bicep language
+- Resource Provider = Provides Azure services
+
+5. Benefits of using Resource Manager
+
+1. Easy Management: Manage multiple Azure resources from one place
+2. Template Deployment: Create resources using ARM templates instead of manual steps
+3. Consistent Deployment: Deploy resources in the same way whenever required
+4. Dependency Management: Creates resources in the correct order
+5. Access Control: Manage user permissions using RBAC
+6. Resource Organization: Organize resources using Tags
+
+6. Scope in Azure
+             : Scope means the level at which we apply management settings, policies and permissions in Azure
+
+Azure has 4 levels of scope:
+
+1. Management Group : Manages multiple subscriptions
+2. Subscription     : Manages all resource groups inside a subscription
+3. Resource Group   : Manages related resources inside a resource group
+4. Resource         : Manages an individual resource like VM or Storage Account
+
+Scope Inheritance : 
+                 Inheritance means settings applied at a higher level automatically apply to lower levels
+
+7. Example:
+- Policy at Subscription level → Applies to all Resource Groups and their resources
+- Policy at Resource Group level → Applies only to that Resource Group and its resources
+- Other Resource Groups will not be affected
+
+Important 
+Management Group → Subscription → Resource Group → Resource
+
+# AWS Organization Structure
+1. Organization Root :
+                 - Top-level container of the organization
+                 - Contains all Organizational Units (OUs) and member accounts
+                 - Policies applied at the root affect all accounts in the organization
+2. Management Account :
+                - Main account used to manage the organization
+                - Creates and manages policies
+                - Enables services and manages member accounts
+3. Organizational Unit (OU) :
+                - A container used to group multiple member accounts
+                - Helps manage accounts together
+                - One OU can contain nested OUs
+4. Nested OU :
+               - An OU inside another OU
+               - Used to create subgroups and organize accounts
+5. Member Accounts :
+                - Individual AWS accounts inside an organization
+                - Used to access and manage AWS services
+                - Permissions and policies can be applied to member accounts
+6. Policies :
+                - Used to control what actions accounts can perform
+                - Policies can be applied at the Root, OU or Account level
+Important 
+         - Organization Root = Top-level container
+         - Management Account = Controls the organization
+         - OU = Groups multiple accounts
+         - Nested OU = OU inside another OU
+         - Member Account = Individual AWS account
+         - Policies = Control permissions and actions
+         
+Hierarchy to remember:
+                    Organization Root
+                            |
+                    Organizational Units (OU)
+                            |
+                    Nested OU (Optional)
+                            |
+                    Member Account
+
+AWS Organizations:
+1. A service used to centrally manage multiple AWS accounts
+
+2. Consolidated Billing: Combines bills of all member accounts into one management account bill
+
+3. Service Control Policies (SCPs): Used to control the maximum permissions available to member accounts
+
+4. Policy Inheritance: Policies applied at the Root are inherited by OUs and member accounts. Policies applied to an OU affect its child OUs and accounts
+
+5. Account Management: You can create, invite, remove and manage member accounts
+
+6. Centralized Management: Manage multiple AWS accounts from one place
+
+7. Delegated Administrator: A member account can be assigned responsibility to manage specific AWS services for the organization
+
+# Google Cloud Resource Hierarchy
+             Google Cloud Resource Hierarchy is used to organize and manage cloud resources in a parent-child structure
+             
+1. Organization
+- Top-level container in Google Cloud
+- Represents a company or organization
+- Manages all folders and projects
+- Controls access and policies centrally
+
+2. Folders
+- Used to group multiple projects.
+- Can contain other folders (Nested Folders).
+- Helps organize resources department-wise or team-wise
+Example: Development, Testing, Production
+
+3. Projects
+- Main container used to create and manage Google Cloud resources
+- Used to enable APIs, manage billing and permissions
+- Every service resource belongs to a project
+Example: Project named dev-project
+
+4. Resources
+- Actual cloud services created inside a project
+- Examples: Virtual Machines, Storage Buckets, Databases and Virtual Networks
+
+   Hierarchy Diagram
+                           Organization
+                       Top-level container
+                               |
+                            Folders
+                  Group projects and subfolders
+                               |
+                           Projects
+             Manage billing, APIs and permissions
+                              |
+                          Resources
+                  VM, Storage, Database, Network
+
+
+5. Important Concepts
+- Nested Folders: A folder inside another folder
+- IAM: Identity and Access Management; controls who can access resources and what they can do
+- Policy Inheritance: Permissions and policies applied at higher levels can be inherited by lower levels
+- Labels: Key-value pairs used to organize and identify resources
+
+Example
+company has:
+- Organization: ABC Company
+- Folder: IT Department
+- Nested Folder: Development
+- Project: Web Application
+- Resources: VM, Cloud Storage, Database
