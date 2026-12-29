@@ -1,0 +1,69 @@
+Microsoft Entra
+1. What is Microsoft Entra
+                   Microsoft Entra is a family of identity and network access products used to manage users, control access and protect an organization's resources
+                  It helps organizations ensure that only authorized users can access applications, devices and resources
+                  
+Main Functions
+
+1. Identity Management  : Manages users, groups and identities
+2. Authentication       : Verifies the identity of users
+3. Access Control       : Controls who can access applications and resources
+4. Security             : Protects against unauthorized access
+5. Monitoring           : Monitors suspicious activities and identity risks
+6. Zero Trust           : Verifies every access request instead of automatically trusting users
+
+2. What is Zero Trust =>
+                   - Zero Trust is a security model based on the principle of Never Trust, Always Verify    
+                   - Every user must be verified
+                   - Every device must be checked
+                   - Access is provided according to permissions
+                    - Resources are protected from unauthorized access
+
+3. Microsoft Entra Products and Services
+
+A. Establish Zero Trust Access Controls
+1. Microsoft Entra ID
+- Cloud-based Identity and Access Management (IAM) service
+- Manages users, groups, devices and applications
+- Provides authentication and access control
+- Protects organizational resources
+- Supports custom domain names
+Example: When an employee logs in to Microsoft 365, Entra ID verifies their identity and provides access according to their permissions
+
+2. Microsoft Entra Domain Services
+- Provides managed domain services
+- Supports Group Policy, LDAP, Kerberos and NTLM authentication
+- Used for legacy applications that cannot support modern authentication
+- Microsoft manages and maintains the domain infrastructure
+Example: A company has an old application that requires Kerberos authentication. Entra Domain Services provides the required authentication without manually managing domain controllers.
+
+B. Secure Access for Employees
+3. Microsoft Entra Private Access
+- Provides secure access to private applications and internal company resources
+- Allows remote employees to access company resources without a traditional VPN
+- Supports corporate networks and multicloud environments
+Example: An employee working from home can securely access an internal company application without using a VPN.
+
+4. Microsoft Entra Internet Access
+- Secures access to internet resources
+- Protects access to SaaS applications and Microsoft 365
+- Provides web content filtering
+- Controls website access based on categories and domain names
+Example: A company blocks access to unwanted or harmful websites using web content filtering
+
+C. Identity Governance
+
+5. Microsoft Entra ID Governance
+- Manages user identities and access permissions
+- Automates access requests and assignments
+- Performs regular access reviews
+- Helps ensure users have only the permissions they need
+- Helps remove unnecessary access
+Example: When a new employee joins a company, they receive the required application access. When they leave, their access can be removed
+
+icrosoft Entra Service	Main Purpose
+1	Microsoft Entra ID :	Identity and access management
+2	Microsoft Entra Domain Services :	Managed domain authentication
+3	Microsoft Entra Private Access:	Secure private resource access
+4	Microsoft Entra Internet Access :	Secure internet access
+5	Microsoft Entra ID Governance :	Manage user access and permissions
