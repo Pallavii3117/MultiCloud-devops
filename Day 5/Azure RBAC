@@ -1,0 +1,74 @@
+Azure Role Based Access Control (Azure RBAC) : 
+
+Azure RBAC helps organizations give different permissions to different users, groups, and applications
+
+Examples
+
+1. Virtual Machine Management: Allow one user to manage Virtual Machines (VMs) and another user to manage Virtual Networks.
+
+2. SQL Database Management: Allow a DBA (Database Administrator) group to manage SQL databases.
+
+3. Resource Group Management: Allow a user to manage all resources inside a particular resource group, such as VMs, websites, and subnets.
+
+4. Application Access: Allow an application to access all resources within a resource group.
+How Azure RBAC Works
+Azure RBAC works by assigning roles to users, groups, or applications.
+
+A Role Assignment consists of three main elements:
+Three elements of Azure RBAC
+
+                  1. Security Principal
+                    Who needs access?
+          User / Group / Application / Managed Identity
+                         |
+                  2. Role Definition
+                What permissions are allowed?
+              Reader / Contributor / Owner
+                         |
+                     3. Scope
+            Where can they access?
+      Subscription / Resource Group / Resource
+
+
+1. Security Principal
+A security principal is an identity that requests access to Azure resources.
+
+There are four types:
+
+- User             : An individual person.
+- Group            : A collection of users.
+- Service Principal: An identity used by an application or service.
+- Managed Identity: An automatically managed identity used by Azure resources to access other services securely.
+
+2. Role Definition – What can they do?
+
+It defines what permissions a user has.
+
+Examples:
+- Reader – Can only view resources.
+- Contributor – Can create, update and delete resources.
+- Owner – Can manage resources and assign access permissions.
+3. Scope – Where can they access?
+
+It defines the level or area where the permissions apply.
+
+Examples:
+- Management Group
+- Subscription
+- Resource Group
+- Individual Resource
+
+Note -
+
+Azure RBAC = Who + What + Where
+- Who = Security Principal
+- What = Role Definition
+- Where = Scope
+
+Simple Example
+
+Suppose you want to give a developer permission to manage a Virtual Machine:
+- Security Principal: Developer (User)
+- Role Definition: Virtual Machine Contributor
+- Scope: Particular Virtual Machine
+This is called a Role Assignment
