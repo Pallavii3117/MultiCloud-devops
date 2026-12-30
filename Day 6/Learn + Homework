@@ -1,0 +1,62 @@
+Azure CLI (Practical Learning)
+1. What is Azure CLI?
+               - Azure CLI (Command-Line Interface) is a tool used to create and manage Azure resources by running commands in a terminal instead of using the Azure Portal
+
+We can use Azure CLI through PowerShell, Command Prompt or other supported terminals
+
+2. Login to Azure
+
+            Command:
+                    az login
+                    or 
+                    az login --use-device-code : that gives link and code for login 
+
+- Used to log in to our Azure account
+- It opens a browser for authentication
+- ask for number of your subscription you want to use
+- After successful login, we can manage Azure resources using commands
+
+3. Check Azure Account Details
+
+             Command:
+                    az account show
+
+- Displays details of the currently logged-in Azure account
+- Shows subscription name, subscription ID and tenant details
+
+4. List Resource Groups
+                   az group list
+View all Resource Groups
+
+5. Create Resource Group:
+                     az group create --name rg-app --location centralindia --tags Owner=Pallavi
+
+- --name: Resource Group name
+- --location: Azure region
+- --tags: Add owner information
+
+6. Update Resource Group
+                  az group update --name rg-app --set tags.Owner=Pallavi
+
+Update the Resource Group tag
+ 
+7. Create Resource Lock
+                   az lock create --name DeleteLock --lock-type CanNotDelete --resource-group rg-app "Owner: Pallavi"
+
+Protect the Resource Group from accidental deletion
+
+8. Check Resource Lock
+                   az lock list --resource-group rg-app --output table
+
+View the applied locks
+
+9. Delete Resource Lock
+                    az lock delete --name DeleteLock --resource-group rg-app
+
+Remove the lock
+
+10. Delete Resource Group
+                    az group delete --name rg-app
+
+Delete the Resource Group and all resources inside it.
+
