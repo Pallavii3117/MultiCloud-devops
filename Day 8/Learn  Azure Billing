@@ -1,0 +1,122 @@
+Azure Billing and Cost Management
+
+#1. What is Microsoft Billing?
+- Microsoft Billing is used to manage payments and expenses for Microsoft products and Azure services
+- Whenever we use Azure services like Virtual Machines, Storage Accounts or Databases, Microsoft charges us according to our usage
+- Using billing, we can check how much we spend, view invoices and manage payments
+
+Example: If we create a Virtual Machine in Azure and use it for a month, Microsoft calculates the charges and adds them to our bill
+
+#2. How Does the Billing Process Work?
+The billing process works in the following way:
+1. First, we create Azure resources
+2. We use those resources according to our requirements
+3. Azure tracks how much we use each resource
+4. Charges are calculated based on usage and pricing
+5. The charges are added to our billing account
+6. Microsoft generates an invoice
+7. We pay the bill
+
+#3. Azure Management Structure
+Azure has different levels to organize and manage resources
+
+1. Management Groups :
+                   Management Groups are used to organize multiple subscriptions together
+For example, an organization can have separate Management Groups for IT, HR and Finance departments
+2. Subscription :
+                   A Subscription is used to manage Azure resources and track their usage and costs
+For example, we can create separate subscriptions for Development, Testing and Production
+
+3. Resource Group :
+                   A Resource Group is a container that holds related Azure resources
+For example, we can keep Virtual Machines, Storage Accounts and Virtual Networks inside one Resource Group
+
+4. Resources :
+                  Resources are the actual services we create and use in Azure
+
+Examples:
+- Virtual Machine
+- Storage Account
+- Virtual Network
+- SQL Database
+
+#4. What is Cost Management?
+Azure Cost Management is used to monitor and control the money spent on Azure services
+It helps us understand where our money is going and how we can reduce unnecessary expenses
+
+For example, if we are spending too much money on Virtual Machines, Cost Management helps us identify those expenses
+
+#5. What Information Does Billing and Cost Management Include?
+It provides information such as:
+- Total amount spent
+- Resource usage
+- Subscription costs
+- Resource Group costs
+- Invoices and payments
+- Taxes and discounts
+- Available credits
+- Cost details of Azure services
+
+#6. Manage Your Billing Account and Invoices
+We can manage our billing account and invoices through the Azure Portal
+
+We can:
+- View our billing account details
+- Check previous invoices
+- Download invoices
+- Check payment status
+- Add or update payment methods
+- Update billing information
+- Check available credits
+
+Example: If we want to know how much we paid for Azure services last month, we can check the previous month's invoice
+
+#7. Report on and Analyze Costs
+Cost Analysis helps us understand how much money we are spending on Azure services.
+
+We can:
+- Check daily and monthly expenses
+- Find which resource is costing more
+- Compare costs between subscriptions
+- View spending reports
+- Identify unnecessary expenses
+
+Example: If we have five Virtual Machines, we can check which Virtual Machine has the highest cost
+
+#8. Organize and Allocate Costs
+This feature helps us organize expenses and divide costs between different departments, teams or projects
+
+We can use:
+- Tags to identify resources
+- Resource Groups to organize resources
+- Subscriptions to separate projects
+- Cost Allocation to divide shared expenses
+Example: If an organization has IT, HR and Finance departments, it can track how much each department spends on Azure
+
+#9. Monitor Costs with Alerts
+Cost Alerts help us know when our Azure spending reaches a particular amount.
+We can create a budget and set alert notifications.
+
+Example:
+
+Suppose our monthly budget is ₹10,000
+- At 50% spending, we receive an alert
+- At 80% spending, we receive another alert
+- At 100% spending, we receive an alert
+This helps us keep track of our expenses
+
+Note: Alerts only notify us. They do not automatically stop Azure resources
+
+#10. Optimize Costs
+Cost Optimization means reducing unnecessary expenses while using Azure services
+
+We can optimize costs in the following ways:
+1. Stop unused resources: Stop Virtual Machines when they are not required
+2. Delete unused resources: Remove resources that are no longer needed
+3. Choose the right size: Select a Virtual Machine according to our requirements
+4. Use Reservations: Get discounts by committing to eligible services for a specific period
+5. Use Autoscaling: Increase or decrease resources according to demand
+6. Use Azure Advisor: Get recommendations to reduce unnecessary costs
+7. Monitor expenses: Regularly check our Azure spending
+
+Example: If we are using a Virtual Machine only during office hours, we can stop it when it is not needed to reduce compute charges.
